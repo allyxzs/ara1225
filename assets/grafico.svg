@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" role="img" aria-label="OEE per production order">
+<rect width="880" height="460" fill="#08130c"/>
+<text x="70" y="34" fill="#dcfce7" font-family="system-ui,sans-serif" font-size="21" font-weight="bold">ARA 1225 · Industrial Production Manager — OEE per order</text>
+<text x="70" y="54" fill="#7fae8d" font-family="system-ui,sans-serif" font-size="13">Fictional demo orders · 2026-12-17 · bar = OEE % (dashed = 85% world-class) · orange ring = scrap rate ×5</text>
+<g font-family="system-ui,sans-serif">
+<line x1="70" y1="390.0" x2="850" y2="390.0" stroke="#14301f" stroke-width="1" /><text x="60" y="394.0" fill="#7fae8d" font-size="12" text-anchor="end">0</text>
+<line x1="70" y1="308.5" x2="850" y2="308.5" stroke="#14301f" stroke-width="1" /><text x="60" y="312.5" fill="#7fae8d" font-size="12" text-anchor="end">25</text>
+<line x1="70" y1="227.0" x2="850" y2="227.0" stroke="#14301f" stroke-width="1" /><text x="60" y="231.0" fill="#7fae8d" font-size="12" text-anchor="end">50</text>
+<line x1="70" y1="178.1" x2="850" y2="178.1" stroke="#14301f" stroke-width="1" /><text x="60" y="182.1" fill="#7fae8d" font-size="12" text-anchor="end">65</text>
+<line x1="70" y1="112.9" x2="850" y2="112.9" stroke="#166534" stroke-width="1" stroke-dasharray="6 4"/><text x="60" y="116.9" fill="#7fae8d" font-size="12" text-anchor="end">85</text>
+<line x1="70" y1="64.0" x2="850" y2="64.0" stroke="#14301f" stroke-width="1" /><text x="60" y="68.0" fill="#7fae8d" font-size="12" text-anchor="end">100</text>
+<rect x="90.5" y="97.3" width="56.5" height="292.7" rx="7" fill="#4ade80"/>
+<circle cx="118.8" cy="356.6" r="6" fill="#08130c" stroke="#fb923c" stroke-width="3"/>
+<text x="118.8" y="87.3" fill="#dcfce7" font-size="13" font-weight="bold" text-anchor="middle">89.79%</text>
+<text x="118.8" y="414" fill="#bbf7d0" font-size="12" text-anchor="middle">OP-101</text>
+<text x="118.8" y="434" fill="#6f977c" font-size="10.5" text-anchor="middle">L1 · running</text>
+<rect x="188.0" y="127.1" width="56.5" height="262.9" rx="7" fill="#22c55e"/>
+<circle cx="216.3" cy="283.7" r="6" fill="#08130c" stroke="#fb923c" stroke-width="3"/>
+<text x="216.3" y="117.1" fill="#dcfce7" font-size="13" font-weight="bold" text-anchor="middle">80.63%</text>
+<text x="216.3" y="414" fill="#bbf7d0" font-size="12" text-anchor="middle">OP-102</text>
+<text x="216.3" y="434" fill="#6f977c" font-size="10.5" text-anchor="middle">L1 · quality</text>
+<rect x="285.5" y="246.0" width="56.5" height="144.0" rx="7" fill="#f87171"/>
+<circle cx="313.8" cy="199.8" r="6" fill="#08130c" stroke="#fb923c" stroke-width="3"/>
+<text x="313.8" y="236.0" fill="#dcfce7" font-size="13" font-weight="bold" text-anchor="middle">44.17%</text>
+<text x="313.8" y="414" fill="#bbf7d0" font-size="12" text-anchor="middle">OP-103</text>
+<text x="313.8" y="434" fill="#6f977c" font-size="10.5" text-anchor="middle">L2 · blocked</text>
+<rect x="383.0" y="90.1" width="56.5" height="299.9" rx="7" fill="#4ade80"/>
+<circle cx="411.3" cy="366.7" r="6" fill="#08130c" stroke="#fb923c" stroke-width="3"/>
+<text x="411.3" y="80.1" fill="#dcfce7" font-size="13" font-weight="bold" text-anchor="middle">92%</text>
+<text x="411.3" y="414" fill="#bbf7d0" font-size="12" text-anchor="middle">OP-104</text>
+<text x="411.3" y="434" fill="#6f977c" font-size="10.5" text-anchor="middle">L2 · running</text>
+<rect x="480.5" y="80.5" width="56.5" height="309.5" rx="7" fill="#4ade80"/>
+<circle cx="508.8" cy="370.1" r="6" fill="#08130c" stroke="#fb923c" stroke-width="3"/>
+<text x="508.8" y="70.5" fill="#dcfce7" font-size="13" font-weight="bold" text-anchor="middle">94.94%</text>
+<text x="508.8" y="414" fill="#bbf7d0" font-size="12" text-anchor="middle">OP-105</text>
+<text x="508.8" y="434" fill="#6f977c" font-size="10.5" text-anchor="middle">L3 · done</text>
+<rect x="578.0" y="185.1" width="56.5" height="204.9" rx="7" fill="#facc15"/>
+<circle cx="606.3" cy="265.3" r="6" fill="#08130c" stroke="#fb923c" stroke-width="3"/>
+<text x="606.3" y="175.1" fill="#dcfce7" font-size="13" font-weight="bold" text-anchor="middle">62.85%</text>
+<text x="606.3" y="414" fill="#bbf7d0" font-size="12" text-anchor="middle">OP-106</text>
+<text x="606.3" y="434" fill="#6f977c" font-size="10.5" text-anchor="middle">L3 · setup</text>
+<rect x="675.5" y="76.8" width="56.5" height="313.2" rx="7" fill="#4ade80"/>
+<circle cx="703.8" cy="376.5" r="6" fill="#08130c" stroke="#fb923c" stroke-width="3"/>
+<text x="703.8" y="66.8" fill="#dcfce7" font-size="13" font-weight="bold" text-anchor="middle">96.07%</text>
+<text x="703.8" y="414" fill="#bbf7d0" font-size="12" text-anchor="middle">OP-107</text>
+<text x="703.8" y="434" fill="#6f977c" font-size="10.5" text-anchor="middle">L1 · done</text>
+<rect x="773.0" y="390.0" width="56.5" height="0.0" rx="7" fill="#f87171"/>
+<circle cx="801.3" cy="390.0" r="6" fill="#08130c" stroke="#fb923c" stroke-width="3"/>
+<text x="801.3" y="380.0" fill="#dcfce7" font-size="13" font-weight="bold" text-anchor="middle">0%</text>
+<text x="801.3" y="414" fill="#bbf7d0" font-size="12" text-anchor="middle">OP-108</text>
+<text x="801.3" y="434" fill="#6f977c" font-size="10.5" text-anchor="middle">L2 · queued</text>
+</g>
+</svg>
